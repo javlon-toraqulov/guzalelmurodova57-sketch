@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BMW M Uzbekistan</title>
+  <meta name="description" content="BMW M modellari, innovatsion texnologiyalar va premium avtomobil tajribasi.">
+  <meta name="keywords" content="BMW M, BMW Uzbekistan, BMW M5, BMW M8, BMW XM">
+  <meta name="geo.region" content="UZ-TK">
+  <meta name="geo.placename" content="Tashkent">
+  <meta property="og:title" content="BMW M Uzbekistan">
+  <meta property="og:description" content="BMW M modellari, innovatsion texnologiyalar va premium avtomobil tajribasi.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+  <header class="navbar">
+    <div class="nav-shell">
+      <a href="#top" class="brand" aria-label="BMW M Uzbekistan home">
+        <img src="assets/logo.jpg" alt="BMW M brand logo">
+        <div class="brand-copy">
+          <strong>BMW M</strong>
+          <span data-i18n="brand_region">Uzbekistan</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav id="site-nav" class="site-nav">
+        <a href="#models" data-i18n="nav_models">Models</a>
+        <a href="#innovation" data-i18n="nav_innovation">Innovation</a>
+        <a href="#compare" data-i18n="nav_compare">Compare</a>
+        <a href="#gallery" data-i18n="nav_gallery">Gallery</a>
+        <a href="#booking" data-i18n="nav_booking">Booking</a>
+        <a href="#faq" data-i18n="nav_faq">FAQ</a>
+        <a href="#contact" data-i18n="nav_contact">Contact</a>
+      </nav>
+
+      <div class="lang-switch" role="group" aria-label="Language switcher">
+        <button type="button" class="lang-btn active" data-lang="uz">UZ</button>
+        <button type="button" class="lang-btn" data-lang="ru">RU</button>
+        <button type="button" class="lang-btn" data-lang="en">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <video class="hero-video" autoplay muted loop playsinline>
+        <source src="assets/bmw-hero.mp4" type="video/mp4">
+      </video>
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content section-shell">
+        <p class="hero-kicker" data-i18n="hero_kicker">BMW M Performance</p>
+        <h1 data-i18n="hero_title">BMW M: PURE PASSION</h1>
+        <p class="hero-description" data-i18n="hero_desc">
+          Premium tezlik, aniq boshqaruv va haydovchilik zavqini bir sahifada his qiling.
+        </p>
+        <div class="hero-actions">
+          <a href="#models" class="btn btn-primary" data-i18n="hero_cta_models">Modellarni ko'rish</a>
+          <a href="#booking" class="btn btn-ghost" data-i18n="hero_cta_booking">Test-drive bron qilish</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="models" class="models-section">
+      <div class="section-shell">
+        <header class="section-heading">
+          <p class="section-kicker" data-i18n="models_kicker">M Collection</p>
+          <h2 data-i18n="models_title">BMW M Models</h2>
+          <p data-i18n="models_desc">Har bir model maksimum quvvat va nafis komfort uchun yaratilgan.</p>
+        </header>
+
+        <div class="models-grid">
+          <article class="model-card" data-model="m5">
+            <figure class="model-image-wrap">
+              <img src="assets/models/bmw-m5.jpg" alt="BMW M5 Competition front performance view">
+            </figure>
+            <div class="model-content">
+              <h3 data-model-field="name">BMW M5 Competition</h3>
+              <ul class="model-specs">
+                <li><span data-i18n="label_hp">Horsepower</span><strong data-model-field="hp">617 hp</strong></li>
+                <li><span data-i18n="label_acc">0-100 km/h</span><strong data-model-field="acc">3.3s</strong></li>
+              </ul>
+              <p class="model-price" data-model-field="price">$120,000 dan boshlab</p>
+              <p class="model-description" data-model-field="shortDesc">
+                Quvvat, aniqlik va kundalik premium komfort uchun yaratilgan sport sedan.
+              </p>
+              <button type="button" class="model-button js-open-modal" data-model="m5" data-i18n="discover">Discover</button>
+            </div>
+          </article>
+
+          <article class="model-card" data-model="m8">
+            <figure class="model-image-wrap">
+              <img src="assets/models/bmw-m8.jpg" alt="BMW M8 Competition in luxury dark scene">
+            </figure>
+            <div class="model-content">
+              <h3 data-model-field="name">BMW M8 Competition</h3>
+              <ul class="model-specs">
+                <li><span data-i18n="label_hp">Horsepower</span><strong data-model-field="hp">617 hp</strong></li>
+                <li><span data-i18n="label_acc">0-100 km/h</span><strong data-model-field="acc">3.2s</strong></li>
+              </ul>
+              <p class="model-price" data-model-field="price">$138,000 dan boshlab</p>
+              <p class="model-description" data-model-field="shortDesc">
+                Gran turismo xarakterini M darajasidagi tezlik va dizayn bilan birlashtiradi.
+              </p>
+              <button type="button" class="model-button js-open-modal" data-model="m8" data-i18n="discover">Discover</button>
+            </div>
+          </article>
+
+          <article class="model-card" data-model="xm">
+            <figure class="model-image-wrap">
+              <img src="assets/models/bmw-xm.jpg" alt="BMW XM high-performance SUV with premium lighting">
+            </figure>
+            <div class="model-content">
+              <h3 data-model-field="name">BMW XM</h3>
+              <ul class="model-specs">
+                <li><span data-i18n="label_hp">Horsepower</span><strong data-model-field="hp">644 hp</strong></li>
+                <li><span data-i18n="label_acc">0-100 km/h</span><strong data-model-field="acc">4.3s</strong></li>
+              </ul>
+              <p class="model-price" data-model-field="price">$159,000 dan boshlab</p>
+              <p class="model-description" data-model-field="shortDesc">
+                Elektrifikatsiya va performance falsafasini premium SUV platformasida namoyish etadi.
+              </p>
+              <button type="button" class="model-button js-open-modal" data-model="xm" data-i18n="discover">Discover</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="innovation" class="innovation-section">
+      <div class="section-shell innovation-layout">
+        <figure class="innovation-media-wrap">
+          <img src="assets/bmw-interior.jpg" alt="BMW interior dashboard with digital cockpit interface">
+        </figure>
+
+        <div class="innovation-content">
+          <header class="section-heading">
+            <p class="section-kicker" data-i18n="innovation_kicker">Technology</p>
+            <h2 data-i18n="innovation_title">Innovation</h2>
+          </header>
+
+          <div class="innovation-features">
+            <article class="feature-item">
+              <h3 data-i18n="feature_1_title">xDrive Intelligent AWD</h3>
+              <p data-i18n="feature_1_desc">
+                Har qanday yo'lda maksimal tortish, nazorat va ishonchni ta'minlaydigan ilg'or to'liq yuritma tizimi.
+              </p>
+            </article>
+            <article class="feature-item">
+              <h3 data-i18n="feature_2_title">BMW Laserlight</h3>
+              <p data-i18n="feature_2_desc">
+                Ko'rinishni kuchaytiradigan va old qismga futuristik imzo beradigan aniq yoritish texnologiyasi.
+              </p>
+            </article>
+            <article class="feature-item">
+              <h3 data-i18n="feature_3_title">Live Cockpit Professional</h3>
+              <p data-i18n="feature_3_desc">
+                Navigatsiya, performance ma'lumotlari va aqlli ulanishni birlashtirgan to'liq raqamli boshqaruv muhiti.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="compare" class="compare-section">
+      <div class="section-shell">
+        <header class="section-heading">
+          <p class="section-kicker" data-i18n="compare_kicker">Comparison</p>
+          <h2 data-i18n="compare_title">Compare Models</h2>
+          <p data-i18n="compare_desc">Ikki modelni tanlang va asosiy ko'rsatkichlarni yonma-yon solishtiring.</p>
+        </header>
+
+        <div class="compare-controls">
+          <label>
+            <span data-i18n="compare_model_a">Model A</span>
+            <select id="compare-first" aria-label="Compare first model"></select>
+          </label>
+          <label>
+            <span data-i18n="compare_model_b">Model B</span>
+            <select id="compare-second" aria-label="Compare second model"></select>
+          </label>
+        </div>
+
+        <div class="compare-grid">
+          <article class="compare-card" data-slot="a">
+            <h3 class="compare-model-name"></h3>
+            <ul>
+              <li><span data-i18n="label_hp">Horsepower</span><strong class="compare-hp"></strong></li>
+              <li><span data-i18n="label_acc">0-100 km/h</span><strong class="compare-acc"></strong></li>
+              <li><span data-i18n="label_price">Price</span><strong class="compare-price"></strong></li>
+            </ul>
+          </article>
+
+          <article class="compare-card" data-slot="b">
+            <h3 class="compare-model-name"></h3>
+            <ul>
+              <li><span data-i18n="label_hp">Horsepower</span><strong class="compare-hp"></strong></li>
+              <li><span data-i18n="label_acc">0-100 km/h</span><strong class="compare-acc"></strong></li>
+              <li><span data-i18n="label_price">Price</span><strong class="compare-price"></strong></li>
+            </ul>
+          </article>
+        </div>
+
+        <p id="compare-summary" class="compare-summary"></p>
+      </div>
+    </section>
+
+    <section id="gallery" class="gallery-section">
+      <div class="section-shell">
+        <header class="section-heading">
+          <p class="section-kicker" data-i18n="gallery_kicker">Visual Experience</p>
+          <h2 data-i18n="gallery_title">Gallery</h2>
+        </header>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item">
+            <img src="assets/gallery/bmw-gallery-1.jpg" alt="BMW M vehicle in dramatic premium studio light">
+          </figure>
+          <figure class="gallery-item">
+            <img src="assets/gallery/bmw-gallery-2.jpg" alt="BMW M model captured in city night atmosphere">
+          </figure>
+          <figure class="gallery-item">
+            <img src="assets/gallery/bmw-gallery-3.jpg" alt="Futuristic BMW concept scene with modern lighting">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="booking" class="booking-section">
+      <div class="section-shell booking-layout">
+        <header class="section-heading">
+          <p class="section-kicker" data-i18n="booking_kicker">Test Drive</p>
+          <h2 data-i18n="booking_title">Booking Form</h2>
+          <p data-i18n="booking_desc">
+            Qulay vaqtni tanlang va test-drive uchun ariza qoldiring. Siz bilan tez orada bog'lanamiz.
+          </p>
+        </header>
+
+        <form class="booking-form" action="https://formsubmit.co/toraqulovjavlon21@gmail.com" method="POST">
+          <input type="hidden" name="_subject" value="BMW M Uzbekistan - New Booking Request">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="true">
+          <p class="sr-only" aria-hidden="true">
+            <label>Leave this field empty: <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label>
+          </p>
+
+          <label>
+            <span data-i18n="form_name">Ism</span>
+            <input type="text" name="name" required data-i18n-placeholder="form_name_ph" placeholder="Ismingiz">
+          </label>
+          <label>
+            <span data-i18n="form_phone">Telefon</span>
+            <input type="tel" name="phone" required data-i18n-placeholder="form_phone_ph" placeholder="+998 90 123 45 67">
+          </label>
+          <label>
+            <span data-i18n="form_email">Email</span>
+            <input type="email" name="email" required data-i18n-placeholder="form_email_ph" placeholder="you@example.com">
+          </label>
+          <label>
+            <span data-i18n="form_model">Model</span>
+            <select name="model" id="booking-model" required></select>
+          </label>
+          <label>
+            <span data-i18n="form_date">Sana</span>
+            <input type="date" name="date" required>
+          </label>
+          <label>
+            <span data-i18n="form_message">Izoh</span>
+            <textarea name="message" rows="4" data-i18n-placeholder="form_message_ph" placeholder="Qulay vaqt yoki qo'shimcha izoh"></textarea>
+          </label>
+          <button type="submit" class="btn btn-primary" data-i18n="form_submit_booking">Booking yuborish</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="faq" class="faq-section">
+      <div class="section-shell">
+        <header class="section-heading">
+          <p class="section-kicker" data-i18n="faq_kicker">Support</p>
+          <h2 data-i18n="faq_title">FAQ</h2>
+        </header>
+
+        <div class="faq-list">
+          <details>
+            <summary data-i18n="faq_1_q">Test-drive qancha vaqt davom etadi?</summary>
+            <p data-i18n="faq_1_a">Odatda 20-40 daqiqa davom etadi va oldindan tanlangan marshrut bo'yicha o'tkaziladi.</p>
+          </details>
+          <details>
+            <summary data-i18n="faq_2_q">Narxlar yakuniymi?</summary>
+            <p data-i18n="faq_2_a">Narxlar konfiguratsiya, opsiyalar va joriy aksiyalarga qarab o'zgarishi mumkin.</p>
+          </details>
+          <details>
+            <summary data-i18n="faq_3_q">Qaysi hujjatlar kerak bo'ladi?</summary>
+            <p data-i18n="faq_3_a">Shaxsni tasdiqlovchi hujjat va amaldagi haydovchilik guvohnomasi talab etiladi.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+      <div class="section-shell contact-layout">
+        <header class="section-heading">
+          <p class="section-kicker" data-i18n="contact_kicker">Connection</p>
+          <h2 data-i18n="contact_title">Contact</h2>
+          <p data-i18n="contact_desc">Savollaringiz uchun biz bilan bog'laning yoki qisqa xabar qoldiring.</p>
+          <ul class="contact-meta">
+            <li><strong data-i18n="contact_phone_label">Telefon:</strong> <a href="tel:+998992064471">+998 99 206 44 71</a></li>
+            <li><strong data-i18n="contact_email_label">Email:</strong> <a href="mailto:toraqulovjavlon21@gmail.com">toraqulovjavlon21@gmail.com</a></li>
+            <li><strong data-i18n="contact_telegram_label">Telegram:</strong> <a href="https://t.me/toraqulov_71" target="_blank" rel="noopener noreferrer">@toraqulov_71</a></li>
+          </ul>
+        </header>
+
+        <form class="contact-form" action="https://formsubmit.co/toraqulovjavlon21@gmail.com" method="POST">
+          <input type="hidden" name="_subject" value="BMW M Uzbekistan - New Contact Message">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="true">
+          <p class="sr-only" aria-hidden="true">
+            <label>Leave this field empty: <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label>
+          </p>
+
+          <label>
+            <span data-i18n="form_name">Ism</span>
+            <input type="text" name="name" required data-i18n-placeholder="form_name_ph" placeholder="Ismingiz">
+          </label>
+          <label>
+            <span data-i18n="form_email">Email</span>
+            <input type="email" name="email" required data-i18n-placeholder="form_email_ph" placeholder="you@example.com">
+          </label>
+          <label>
+            <span data-i18n="form_message">Xabar</span>
+            <textarea name="message" rows="4" required data-i18n-placeholder="contact_message_ph" placeholder="Xabaringizni yozing"></textarea>
+          </label>
+          <button type="submit" class="btn btn-primary" data-i18n="form_submit_contact">Xabar yuborish</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="section-shell footer-shell">
+      <p>© <span id="year"></span> BMW M Uzbekistan</p>
+      <a href="#top" data-i18n="back_to_top">Yuqoriga qaytish</a>
+    </div>
+  </footer>
+
+  <dialog id="model-modal" class="model-modal">
+    <form method="dialog" class="modal-close-wrap">
+      <button type="submit" class="modal-close" aria-label="Close">×</button>
+    </form>
+    <div class="modal-body">
+      <img id="modal-image" src="" alt="BMW model detail">
+      <div class="modal-content">
+        <p class="modal-kicker" data-i18n="modal_kicker">Model Details</p>
+        <h3 id="modal-title"></h3>
+        <ul>
+          <li><span data-i18n="label_hp">Horsepower</span><strong id="modal-hp"></strong></li>
+          <li><span data-i18n="label_acc">0-100 km/h</span><strong id="modal-acc"></strong></li>
+          <li><span data-i18n="label_price">Price</span><strong id="modal-price"></strong></li>
+        </ul>
+        <p id="modal-description"></p>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
